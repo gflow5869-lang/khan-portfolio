@@ -324,3 +324,126 @@ te;
         margin: 15px 0;
     }
 }
+.project-card {
+    transition: all 0.4s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px crimson;
+    border-color: #ff1744;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+.card {
+    animation: fadeUp 1s ease both;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h1, h2 {
+    animation: softGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes softGlow {
+    from {
+        text-shadow: 0 0 5px crimson;
+    }
+    to {
+        text-shadow: 0 0 18px crimson;
+    }
+}
+
+.view-btn {
+    transition: all 0.4s ease;
+}
+
+.view-btn:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 20px crimson;
+}
+body {
+    background: linear-gradient(
+        -45deg,
+        #050505,
+        #180008,
+        #080808,
+        #25000b
+    );
+    background-size: 400% 400%;
+    animation: redBackground 15s ease infinite;
+}
+
+@keyframes redBackground {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+.project-card {
+    transform-style: preserve-3d;
+    perspective: 1000px;
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-10px) rotateX(4deg) rotateY(-3deg);
+    box-shadow: 0 15px 30px rgba(220, 20, 60, 0.35);
+}
+
+.card {
+    transform-style: preserve-3d;
+    transition: transform 0.5s ease;
+}
+
+.view-btn {
+    box-shadow: 0 5px 15px rgba(220, 20, 60, 0.25);
+}
+.particles {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.particles span {
+    position: absolute;
+    bottom: -20px;
+    width: 5px;
+    height: 5px;
+    background: crimson;
+    border-radius: 50%;
+    box-shadow: 0 0 12px crimson;
+    animation: particleMove 10s linear infinite;
+}
+
+.particles span:nth-child(1) { left: 10%; animation-delay: 0s; }
+.particles span:nth-child(2) { left: 25%; animation-delay: 2s; }
+.particles span:nth-child(3) { left: 40%; animation-delay: 4s; }
+.particles span:nth-child(4) { left: 55%; animation-delay: 1s; }
+.particles span:nth-child(5) { left: 70%; animation-delay: 3s; }
+.particles span:nth-child(6) { left: 85%; animation-delay: 5s; }
+.particles span:nth-child(7) { left: 95%; animation-delay: 2s; }
+.particles span:nth-child(8) { left: 15%; animation-delay: 6s; }
+
+@keyframes particleMove {
+    from {
+        transform: translateY(0) scale(0.5);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(-110vh) scale(1.5);
+        opacity: 0.8;
+    }
+}
