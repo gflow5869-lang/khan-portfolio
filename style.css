@@ -1,0 +1,326 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #090909;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    animation: pageLoad 1s ease;
+}
+
+header {
+    padding: 25px 10px;
+    background: #151515;
+}
+
+.logo {
+    color: crimson;
+    margin-bottom: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: crimson;
+}
+
+.hero {
+    padding: 100px 15px;
+}
+
+.hero h1 {
+    color: crimson;
+  
+body {
+    background: linear-gradient(
+        -45deg,
+        #090909,
+        #24000b,
+        #111111,
+        #380010
+    );
+    background-size: 400% 400%;
+    animation: backgroundMove 10s ease infinite;
+}
+
+@keyframes backgroundMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+  font-size: 32px;
+    animation: slideDown 1s ease;
+}
+
+.hero p {
+    margin: 20px;
+    color: #ccc;
+}
+
+.glow-btn {
+    display: inline-block;
+    padding: 14px 25px;
+    background: crimson;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.glow-btn:hover {
+    box-shadow: 0 0 20px crimson;
+    transform: translateY(-4px);
+}
+
+.card {
+    margin: 25px 15px;
+    padding: 35px 20px;
+    background: #191919;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px crimson;
+}
+
+.card h2 {
+    color: crimson;
+    margin-bottom: 15px;
+}
+
+.fade-in {
+    animation: fadeIn 1.5s ease;
+}
+
+@keyframes pageLoad {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.logo {
+    color: crimson;
+    text-shadow: 0 0 10px crimson, 0 0 25px red;
+    animation: glow 2s infinite alternate;
+}
+
+.tagline {
+    color: whi
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.social-links a {
+    color: white;
+    background: crimson;
+    padding: 12px 18px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: #ff1744;
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px crimson;
+}
+te;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 5px crimson;
+    }
+    to {
+        text-shadow: 0 0 25px red;
+    }
+}
+
+.skill {
+    text-align: left;
+    margin: 20px 0;
+}
+
+.skill-bar {
+    width: 100%;
+    height: 14px;
+    background: #333;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.skill-fill {
+    height: 100%;
+    background: crimson;
+    border-radius: 20px;
+    animation: skillGrow 2s ease forwards;
+}
+
+.html {
+    width: 85%;
+}
+
+.css {
+    width: 75%;
+}
+
+.design {
+    width: 65%;
+}
+
+@keyframes skillGrow {
+    from {
+        width: 0;
+    }
+}
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.social-links a {
+    color: white;
+    background: crimson;
+    padding: 12px 18px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: #ff1744;
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px crimson;
+}.project-card {
+    background: #222;
+    padding: 30px 20px;
+    margin: 25px 0;
+    border: 1px solid crimson;
+    border-radius: 18px;
+    transition: 0.4s;
+    text-align: center;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px crimson;
+    border-color: #ff1744;
+}
+
+.project-card h3 {
+    color: white;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: #ccc;
+}
+.view-btn {
+    display: inline-block;
+    background: crimson;
+    color: white;
+    padding: 10px 22px;
+    margin-top: 15px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.view-btn:hover {
+    background: #ff1744;
+    box-shadow: 0 0 15px crimson;
+    transform: scale(1.05);
+}
+.footer {
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 40px;
+    background: #111;
+    border-top: 2px solid crimson;
+}
+
+.footer h3 {
+    color: crimson;
+    text-shadow: 0 0 10px crimson;
+}
+
+.footer p {
+    color: #ccc;
+    margin-top: 10px;
+}
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .card {
+        padding: 20px 15px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .project-card {
+        margin: 15px 0;
+    }
+}
