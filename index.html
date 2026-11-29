@@ -7,10 +7,15 @@
     <title>My Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
-
+  <body>
+<button id="themeToggle" onclick="toggleTheme()">
+    🌙 Dark / Light Mode
+</button>
     <header>
-        <h2 class="logo">RAMZAN KHAN PORTFOLIO</h2>
+        <div class="logo">
+    <img src="rk-logo.png" alt="RK Logo">
+    <span>RAMZAN KHAN PORTFOLIO</span>
+        </div>
         <nav><p class="tagline">WELCOME TO MY DIGITAL WORLD</p>
             
 <nav>
@@ -41,7 +46,9 @@
         </p>
 
         <div class="hero-buttons">
-            
+    <a href="Ramzan_Khan_CV_with_Email.pdf" download class="glow-btn">
+    📄 Download My CV
+    </a>        
 <a href="https://www.fiverr.com/s/mmYqEyz"
    class="glow-btn" target="_blank">
     Hire Me on Fiverr
@@ -51,8 +58,10 @@
    class="glow-btn" target="_blank">
     Follow Me on TikTok
 </a>
-
         </div>
+<div class="visitor-counter">
+    👀 Total Visits: <span id="visitCount">0</span>
+</div>
 
     </div>
 </section>
@@ -187,5 +196,6 @@ My goal is to turn creative ideas into reality through technology..</p>
     <span></span>
     <span></span>
   </div>
-</body>
+<script src="script.js"></script>
+  </body>
 </html>
